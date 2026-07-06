@@ -1,14 +1,130 @@
-[
-  {
-    "id": "1",
-    "title": "Танцующие фрукты - Смузи Микс",
-    "url": "https://rutube.ru/video/828fc1fd7b52af5009d260478227ae4f/",
-    "platform": "youtube"
-  },
-  {
-    "id": "2", 
-    "title": "Hey Bear Sensory - Fruit Salad Dance Party",
-    "url": "https://www.youtube.com/watch?v=wzGRs-C8kqs&t=4s",
-    "platform": "rutube"
-  }
-]
+{
+  "categories": [
+	{
+	  "id": "sleep",
+	  "title": "Засыпание",
+	  "videos": [
+		{
+		  "id": "sleep_1",
+		  "title": "Белый шум для сна малыша",
+		  "url": "",
+		  "platform": "youtube"
+		},
+		{
+		  "id": "sleep_2",
+		  "title": "Колыбельная перед сном",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "fun",
+	  "title": "Развлечение",
+	  "videos": [
+		{
+		  "id": "fun_1",
+		  "title": "Танцующие фрукты - Смузи Микс",
+		  "url": "https://rutube.ru/video/828fc1fd7b52af5009d260478227ae4f/",
+		  "platform": "rutube"
+		},
+		{
+		  "id": "fun_2",
+		  "title": "Hey Bear Sensory - Fruit Salad Dance Party",
+		  "url": "https://www.youtube.com/watch?v=wzGRs-C8kqs&t=4s",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "development",
+	  "title": "Развитие",
+	  "videos": [
+		{
+		  "id": "development_1",
+		  "title": "",
+		  "url": "",
+		  "platform": "rutube"
+		},
+		{
+		  "id": "development_2",
+		  "title": "",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "care",
+	  "title": "Уход",
+	  "videos": [
+		{
+		  "id": "care_1",
+		  "title": "Как правильно купать малыша",
+		  "url": "",
+		  "platform": "youtube"
+		},
+		{
+		  "id": "care_2",
+		  "title": "Ежедневный уход за новорожденным",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "experts",
+	  "title": "Советы",
+	  "videos": [
+		{
+		  "id": "experts_1",
+		  "title": "Регресс сна у малыша",
+		  "url": "",
+		  "platform": "youtube"
+		},
+		{
+		  "id": "experts_2",
+		  "title": "Как уменьшить ночные пробуждения",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "music",
+	  "title": "Музыка",
+	  "videos": [
+		{
+		  "id": "music_1",
+		  "title": "Колыбельные без рекламы",
+		  "url": "",
+		  "platform": "youtube"
+		},
+		{
+		  "id": "music_2",
+		  "title": "Спокойная музыка для сна малыша",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	},
+	{
+	  "id": "parents",
+	  "title": "Родителям",
+	  "videos": [
+		{
+		  "id": "parents_1",
+		  "title": "Как наладить режим сна ребенка",
+		  "url": "",
+		  "platform": "youtube"
+		},
+		{
+		  "id": "parents_2",
+		  "title": "Ошибки при укладывании малыша",
+		  "url": "",
+		  "platform": "youtube"
+		}
+	  ]
+	}
+  ]
+}
